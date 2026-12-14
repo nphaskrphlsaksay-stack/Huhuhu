@@ -1,0 +1,6 @@
+local args = {
+	"AirDash",
+	true,
+	5294213571
+}
+game:GetService("ReplicatedStorage"):WaitForChild("HalfPunch"):WaitForChild("Remotes"):WaitForChild("Admin"):FireServer(unpack(args))
